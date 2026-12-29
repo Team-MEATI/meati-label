@@ -1,0 +1,12 @@
+services:
+  label:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    networks:
+      - meati
+
+networks:
+  meati:
+    external: true
+    name: app_default
